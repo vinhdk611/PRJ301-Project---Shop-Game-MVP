@@ -1,0 +1,170 @@
+/* === HERO (NHỎ HƠN CHO TRANG QUẢN LÝ) === */
+.hero-small {
+    background: linear-gradient(90deg, #1a1a1a, #2c2c2c);
+    padding: 40px 20px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.hero-small h2 {
+    font-size: 26px;
+    background: linear-gradient(90deg, #03DAC6, #6200EE);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: fadeInDown 0.8s ease forwards;
+}
+
+/* === GHI ĐÈ BẢNG NGƯỜI DÙNG THÀNH NỀN TRẮNG === */
+.modern-table {
+    background: #fff !important;           /* nền trắng hoàn toàn */
+    color: #222 !important;                /* chữ tối */
+    backdrop-filter: none !important;      /* bỏ hiệu ứng kính mờ */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+/* Tiêu đề bảng */
+.modern-table thead {
+    background: #f3e5f5;        /* tím nhạt nhẹ */
+}
+.modern-table th {
+    color: #4a148c;             /* tím đậm, dễ đọc */
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+/* Dòng dữ liệu */
+.modern-table td {
+    color: #333;                /* chữ tối */
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+.modern-table tbody tr:hover {
+    background: rgba(245,245,245,0.9); /* hover xám nhạt */
+}
+
+
+/* === NÚT HÀNH ĐỘNG === */
+.btn-view,
+.btn-delete {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #fff;
+}
+
+.btn-view {
+    background: linear-gradient(90deg, #03DAC6, #6200EE);
+    box-shadow: 0 4px 10px rgba(98,0,238,0.3);
+}
+.btn-view:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(3,218,198,0.4);
+}
+
+.btn-delete {
+    background: linear-gradient(90deg, #ff1744, #d50000);
+    box-shadow: 0 4px 10px rgba(255,23,68,0.3);
+}
+.btn-delete:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255,23,68,0.45);
+}
+/* === NÚT THÊM ACC MỚI === */
+.btn-add-wrapper {
+    text-align: right;
+    margin-bottom: 20px;
+}
+.btn-add {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #03DAC6, #6200EE);
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(98,0,238,0.3);
+}
+.btn-add:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(3,218,198,0.4);
+}
+
+
+/* === THÔNG BÁO === */
+.message-box {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+    animation: fadeInDown 0.6s ease forwards;
+}
+.message-success {
+    background: linear-gradient(90deg, #03DAC6, #6200EE);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(98,0,238,0.4);
+}
+/* === FIX: MỞ RỘNG BẢNG QUẢN LÝ ACC === */
+.content.container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 40px;
+}
+
+.modern-table {
+    width: 100%;
+    min-width: 100%;
+    table-layout: fixed; /* giúp cột chia đều, không co lại */
+}
+
+.modern-table th, 
+.modern-table td {
+    white-space: nowrap; /* giữ nội dung 1 dòng */
+    text-align: center;
+}
+
+.modern-table img {
+    width: 80px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.modern-table img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(98,0,238,0.3);
+}
+.modern-table td:nth-child(2),
+.modern-table th:nth-child(2) {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.modern-table img {
+    width: 80px;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto; /* canh giữa ảnh */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.modern-table img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(98,0,238,0.3);
+}
+
+/* --- CHO PHÉP CHỮ XUỐNG DÒNG, TRÁNH LỖI CHÈN --- */
+.modern-table th,
+.modern-table td {
+    white-space: normal; /* cho phép xuống dòng */
+    word-wrap: break-word;
+    text-align: center;
+    vertical-align: middle;
+}
+
+

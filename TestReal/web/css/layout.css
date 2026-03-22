@@ -1,0 +1,151 @@
+/* === LAYOUT CHUNG (CÔNG NGHỆ & HIỆN ĐẠI) === */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    transition: all 0.3s ease;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    background: #f5f7ff;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    color: #333;
+    scroll-behavior: smooth;
+}
+body.bg-login {
+    background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/4c3979d9-9e37-4b92-97e0-1421cf503d28/dgg35wu-5d7f59fe-6e46-4138-8d7a-0ecdc4ce5066.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi80YzM5NzlkOS05ZTM3LTRiOTItOTdlMC0xNDIxY2Y1MDNkMjgvZGdnMzV3dS01ZDdmNTlmZS02ZTQ2LTQxMzgtOGQ3YS0wZWNkYzRjZTUwNjYuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Oq8SgtoEj4pb2-3g_3smwfVL1hdaUOr8P1neKuI9pcA'); /* Đường dẫn ảnh nền */
+    background-repeat: no-repeat;
+    background-size: cover;       /* Ảnh phủ toàn bộ màn hình */
+    background-position: center;  /* Ảnh căn giữa */
+    background-attachment: fixed; /* Ảnh nền cố định khi cuộn trang */
+    color: #333;                  /* Màu chữ mặc định */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+body.mn-login {
+    background-image: url('https://cdn.aptoide.com/imgs/f/a/d/fad34f1816a2f5d7ee8b72f9e24b4d93.png'); /* Đường dẫn ảnh nền */
+    background-repeat: no-repeat;
+    background-size: cover;       /* Ảnh phủ toàn bộ màn hình */
+    background-position: center;  /* Ảnh căn giữa */
+    background-attachment: fixed; /* Ảnh nền cố định khi cuộn trang */
+    color: #333;                  /* Màu chữ mặc định */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+body.rc {
+    background-image: url('https://images.wallpapersden.com/image/download/free-fire-squad-4k_bGhpZ2WUmZqaraWkpJRobWllrWdma2U.jpg'); /* Đường dẫn ảnh nền */
+    background-repeat: no-repeat;
+    background-size: cover;       /* Ảnh phủ toàn bộ màn hình */
+    background-position: center;  /* Ảnh căn giữa */
+    background-attachment: fixed; /* Ảnh nền cố định khi cuộn trang */
+    color: #333;                  /* Màu chữ mặc định */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+body.prf {
+    background-image: url('https://hoanghamobile.com/tin-tuc/wp-content/uploads/2023/07/anh-lien-quan-54.jpg'); /* Đường dẫn ảnh nền */
+    background-repeat: no-repeat;
+    background-size: cover;       /* Ảnh phủ toàn bộ màn hình */
+    background-position: center;  /* Ảnh căn giữa */
+    background-attachment: fixed; /* Ảnh nền cố định khi cuộn trang */
+    color: #333;                  /* Màu chữ mặc định */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+body {
+    background: #ffffff; /* Nền trắng mặc định cho tất cả trang */
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: none;
+    /* animation: fadeInPage 0.8s ease-in; */
+}
+
+
+.content {
+    flex: 1;
+    position: relative;
+    z-index: 1;
+}
+
+/* === FOOTER (PHONG CÁCH CÔNG NGHỆ) === */
+footer {
+    background: linear-gradient(90deg, #0d102b, #1e2a8a);
+    color: #ccc;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 50px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hiệu ứng ánh sáng quét qua footer */
+footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120px;
+    width: 80px;
+    height: 100%;
+    background: linear-gradient(120deg, rgba(255,255,255,0.25), transparent);
+    transform: skewX(-25deg);
+    animation: shine 4s infinite linear;
+}
+
+footer::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 50% 0%, rgba(98, 0, 238, 0.1), transparent 60%);
+    pointer-events: none;
+}
+
+footer p {
+    margin: 0;
+    z-index: 2;
+    position: relative;
+    color: #ddd;
+}
+
+footer a {
+    color: #03DAC6;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+footer a:hover {
+    color: #6200EE;
+    transform: translateY(-2px);
+}
+
+/* === ANIMATIONS === */
+@keyframes shine {
+    0% { left: -150px; }
+    100% { left: 120%; }
+}
+
+

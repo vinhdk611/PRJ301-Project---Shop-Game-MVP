@@ -1,0 +1,111 @@
+/* === FORM STYLING === */
+.form-wrapper {
+    background: #fff;
+    padding: 35px 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    max-width: 480px;
+    margin: 40px auto;
+    transition: all 0.3s ease;
+}
+
+.form-wrapper:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.form-wrapper h2 {
+    text-align: center;
+    color: #1E2A8A; /* Màu xanh dương đậm hiện đại */
+    margin-bottom: 30px;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.form-wrapper label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+    text-align: left;
+}
+
+.form-wrapper input[type="text"],
+.form-wrapper input[type="email"],
+.form-wrapper input[type="password"],
+.form-wrapper input[type="number"],
+.form-wrapper textarea,
+.form-wrapper select {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1.8px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    background-color: #fafafa;
+}
+
+.form-wrapper input:focus,
+.form-wrapper textarea:focus,
+.form-wrapper select:focus {
+    border-color: #6200EE; /* Màu tím hiện đại */
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(98, 0, 238, 0.2);
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.form-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.form-btn.save {
+    background-color: #6200EE; /* Màu tím hiện đại */
+    color: white;
+}
+
+.form-btn.save:hover {
+    background-color: #3700B3;
+    transform: translateY(-3px);
+}
+
+.form-btn.cancel {
+    background-color: #555;
+    color: white;
+}
+
+.form-btn.cancel:hover {
+    background-color: #333;
+    transform: translateY(-3px);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

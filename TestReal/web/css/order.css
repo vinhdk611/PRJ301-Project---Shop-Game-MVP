@@ -1,0 +1,129 @@
+/* ======= BẢNG CHUNG ======= */
+.table-custom {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+.table-custom thead tr {
+    background: linear-gradient(90deg, #6200EE, #03DAC6);
+    color: white;
+    font-weight: 600;
+    text-align: left;
+}
+
+.table-custom th,
+.table-custom td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.table-custom tbody tr:hover {
+    background-color: #f3f3f3;
+    transition: background-color 0.3s ease;
+}
+
+/* ======= ẢNH NHỎ CHO ORDER DETAILS ======= */
+.order-game-img {
+    width: 80px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(98, 0, 238, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.order-game-img:hover {
+    transform: scale(1.1);
+}
+
+/* ======= FORM INLINE ======= */
+.inline-form {
+    display: inline;
+}
+
+/* ======= NÚT CHUNG ======= */
+.btn-primary {
+    padding: 8px 18px;
+    background: #6200EE;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(98, 0, 238, 0.6);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+    text-decoration: none;
+}
+
+.btn-primary:hover {
+    background: #3700B3;
+    box-shadow: 0 6px 15px rgba(55, 0, 179, 0.8);
+    transform: translateY(-2px);
+}
+
+.btn-delete {
+    padding: 8px 18px;
+    background: #E53935;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(229, 57, 53, 0.6);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.btn-delete:hover {
+    background: #B71C1C;
+    box-shadow: 0 6px 15px rgba(183, 28, 28, 0.8);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    padding: 10px 25px;
+    background: linear-gradient(90deg, #6200EE, #03DAC6);
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 0 10px;
+    box-shadow: 0 4px 12px rgba(98,0,238,0.5);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(90deg, #03DAC6, #6200EE);
+    box-shadow: 0 6px 18px rgba(3,218,198,0.8);
+    transform: translateY(-3px);
+}
+.form-wrapper {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+/* Tiêu đề trong form-wrapper2 */
+.form-wrapper2 h2 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 700;
+
+    /* gradient text */
+    background: linear-gradient(90deg, #03DAC6, #6200EE);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+

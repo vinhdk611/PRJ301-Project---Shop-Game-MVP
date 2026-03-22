@@ -1,0 +1,332 @@
+/* === HERO BAR (THANH TIÊU ĐỀ CHI TIẾT) === */
+.hero {
+    width: 100%;
+    background: linear-gradient(90deg, #1a1a1a, #2c2c2c); /* màu nền tối sang trọng */
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    animation: fadeInDown 0.8s ease forwards;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ánh sáng di chuyển nhẹ trên nền */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -50%;
+    width: 200%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.05),
+        transparent
+    );
+    animation: shimmer 6s infinite linear;
+}
+
+/* chữ sáng nổi bật */
+.hero h2 {
+    color: #f5f5f5;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    z-index: 2;
+}
+
+.hero-slider {
+    position: relative;
+    width: 92%;
+    max-width: 1200px;
+    height: 500px;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+    background: #000;
+}
+
+.slides {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       
+    object-position: center; 
+    border-radius: 20px;
+}
+
+/* Nút điều hướng */
+.hero-slider button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.4);
+    color: #000;
+    border: none;
+    font-size: 36px;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: all 0.3s;
+    z-index: 10;
+}
+
+.hero-slider button:hover {
+    background: rgba(255,255,255,0.9);
+    color: #1e2a8a;
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+/* Dấu chấm tròn */
+.dots {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background: rgba(255,255,255,0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dot.active {
+    background: #03DAC6;
+}
+
+
+/* === PRODUCT LIST === */
+.products {
+    padding: 40px 0;
+    background: transparent;
+}
+
+.products h2{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #1e2a8a;
+    font-weight: 700;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* luôn chia 4 cột */
+    gap: 25px;
+    padding: 0 20px;
+    justify-items: center; /* căn giữa item trong cột */
+}
+
+
+.product-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    transition: all 0.4s ease;
+    width: 100%;
+    max-width: 280px;
+
+    /* 🌫 Viền xám mờ + bóng nhẹ */
+    border: 1px solid rgba(0, 0, 0, 0.1);  /* viền xám nhạt */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* bóng nhẹ, mờ */
+}
+
+/* Khi hover: nhô lên nhẹ, viền rõ hơn một chút */
+.product-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(0, 0, 0, 0.25); /* viền xám đậm hơn tí */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+.product-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1e2a8a;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #555;
+    margin: 4px 0;
+}
+
+.price {
+    color: #6200EE;
+    font-weight: 700;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+/* === BUTTON === */
+.product-card button {
+    background: linear-gradient(90deg, #6200EE, #03DAC6);
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.35s ease;
+    box-shadow: 0 4px 12px rgba(98,0,238,0.3);
+}
+
+.product-card button:hover {
+    background: linear-gradient(90deg, #3700B3, #018786);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(98,0,238,0.4);
+}
+/* === PRODUCT LIST 2 === */
+.product-list2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 0 20px;
+}
+
+/* === PRODUCT CARD 2 === */
+.product-card2 {
+    background-color: #f8f8f8; /* nền xám rất nhạt */
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(0, 0, 0, 0.1); /* viền xám mờ */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* bóng nhẹ */
+}
+
+/* Hover: ảnh giãn nhẹ + khung nổi hơn */
+.product-card2:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Ảnh */
+.product-card2 img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease;
+}
+
+/* Ảnh giãn nhẹ khi hover */
+.product-card2:hover img {
+    transform: scale(1.05);
+}
+
+/* Tiêu đề và text */
+.product-card2 h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1e2a8a;
+}
+
+.product-card2 p {
+    font-size: 14px;
+    color: #555;
+    margin: 4px 0;
+}
+
+.price2 {
+    color: #6200EE;
+    font-weight: 700;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+/* Nút */
+.product-card2 button {
+    background: linear-gradient(90deg, #6200EE, #03DAC6);
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.35s ease;
+    box-shadow: 0 4px 12px rgba(98,0,238,0.3);
+}
+
+.product-card2 button:hover {
+    background: linear-gradient(90deg, #3700B3, #018786);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(98,0,238,0.4);
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* hiệu ứng xuất hiện */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* hiệu ứng ánh sáng chạy ngang */
+@keyframes shimmer {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(50%); }
+}
+

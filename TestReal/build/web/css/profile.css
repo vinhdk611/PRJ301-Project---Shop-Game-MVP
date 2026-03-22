@@ -1,0 +1,233 @@
+/* === USER PROFILE PAGE (PHONG CÁCH CÔNG NGHỆ HIỆN ĐẠI) === */
+.profile-container {
+    max-width: 650px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Ánh sáng động nền */
+.profile-container::before,
+.profile-container::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    filter: blur(90px);
+    opacity: 0.3;
+    z-index: -1;
+}
+
+.profile-container::before {
+    background: radial-gradient(circle, #6200EE, transparent 70%);
+    top: -100px;
+    left: -80px;
+    animation: floatLight 7s infinite alternate ease-in-out;
+}
+
+.profile-container::after {
+    background: radial-gradient(circle, #03DAC6, transparent 70%);
+    bottom: -100px;
+    right: -80px;
+    animation: floatLight 8s infinite alternate-reverse ease-in-out;
+}
+
+/* === AVATAR === */
+.profile-container img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid transparent;
+    background: linear-gradient(135deg, #6200EE, #03DAC6);
+    padding: 4px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 25px rgba(98,0,238,0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(3,218,198,0.6);
+}
+
+/* === USER NAME === */
+.profile-container h2 {
+    color: #9c27b0;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px #9c27b0, 0 0 16px #9c27b0, 0 0 24px #9c27b0;
+    animation: neonGlow 1.5s infinite alternate;
+}
+
+.profile-container p {
+    font-size: 16px;
+    margin: 6px 0;
+    background: linear-gradient(90deg, #7b1fa2, #e91e63); /* tím → hồng */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.4); /* bóng nhẹ giúp nổi trên nền */
+}
+
+
+
+/* === PROFILE INFO === */
+.profile-info p {
+    font-size: 16px;
+    margin: 6px 0;
+    background: linear-gradient(90deg, #03DAC6, #6200EE);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.4); /* bóng nhẹ */
+}
+
+
+/* === ROLE BADGE === */
+.role-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 14px;
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    box-shadow: 0 0 12px rgba(255,255,255,0.15);
+}
+
+.role-admin {
+    background: linear-gradient(90deg, #ff4081, #6200EE);
+    box-shadow: 0 0 15px rgba(233,30,99,0.4);
+}
+
+.role-seller {
+    background: linear-gradient(90deg, #00E676, #03DAC6);
+    box-shadow: 0 0 15px rgba(0,230,118,0.4);
+}
+
+.role-buyer {
+    background: linear-gradient(90deg, #757575, #bdbdbd);
+    box-shadow: 0 0 15px rgba(189,189,189,0.4);
+}
+
+/* === BUTTONS === */
+.profile-buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.profile-buttons a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+/* Nút chung */
+.profile-btn,
+.logout-btn,
+.view-order-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Nút chính (Edit Profile) */
+.profile-btn {
+    background: linear-gradient(90deg, #6200EE, #03DAC6);
+    color: #fff;
+    box-shadow: 0 6px 15px rgba(98,0,238,0.3);
+}
+
+.profile-btn:hover {
+    background: linear-gradient(90deg, #3700B3, #018786);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(98,0,238,0.5);
+}
+
+/* Logout */
+.logout-btn {
+    background: linear-gradient(90deg, #ff1744, #d50000);
+    color: #fff;
+    box-shadow: 0 6px 15px rgba(255,23,68,0.3);
+}
+
+.logout-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255,23,68,0.5);
+}
+
+/* View Orders */
+.view-order-btn {
+    background: linear-gradient(90deg, #03DAC6, #00BFA5);
+    color: #fff;
+    box-shadow: 0 6px 15px rgba(3,218,198,0.4);
+}
+
+.view-order-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(3,218,198,0.6);
+    animation: pulseGlow 1.5s infinite;
+}
+
+.view-order-btn:active {
+    transform: scale(0.95);
+    box-shadow: 0 3px 8px rgba(3,218,198,0.4);
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatLight {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(50px, 40px); }
+}
+
+/* Hiệu ứng nhịp sáng cho nút */
+@keyframes pulseGlow {
+    0% { box-shadow: 0 0 10px rgba(3,218,198,0.5); }
+    70% { box-shadow: 0 0 25px rgba(3,218,198,0); }
+    100% { box-shadow: 0 0 10px rgba(3,218,198,0.5); }
+}
+@keyframes neonGlow {
+    0% {
+        text-shadow: 0 0 4px #9c27b0, 0 0 8px #9c27b0, 0 0 12px #9c27b0;
+    }
+    50% {
+        text-shadow: 0 0 8px #9c27b0, 0 0 16px #9c27b0, 0 0 24px #9c27b0;
+    }
+    100% {
+        text-shadow: 0 0 12px #9c27b0, 0 0 24px #9c27b0, 0 0 32px #9c27b0;
+    }
+}

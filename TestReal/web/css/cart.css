@@ -1,0 +1,303 @@
+/* === CART PAGE === */
+.cart-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    border-radius: 15px;
+    padding: 30px 35px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeInUp 0.7s ease-out forwards;
+    transition: transform 0.3s ease-in-out;
+}
+
+.cart-container:hover {
+    transform: scale(1.02);
+}
+
+.cart-container h2 {
+    text-align: center;
+    color: #1E2A8A; /* Màu xanh dương hiện đại */
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.cart-table th, .cart-table td {
+    padding: 18px 15px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #555;
+}
+
+.cart-table th {
+    background-color: #f6f6f6;
+    color: #333;
+}
+
+.cart-table td img {
+    width: 90px;
+    height: 90px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.cart-table tr:hover {
+    background-color: rgba(30, 42, 138, 0.05);
+    transition: background 0.3s ease;
+}
+
+.cart-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-summary {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1E2A8A;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.cart-summary span {
+    margin-right: 10px;
+}
+
+.cart-summary .btn-primary {
+    background-color: #6200EE; /* Màu tím hiện đại */
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.cart-summary .btn-primary:hover {
+    background-color: #3700B3;
+    transform: translateY(-3px);
+}
+
+.cart-summary .btn-secondary {
+    background-color: #555;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.cart-summary .btn-secondary:hover {
+    background-color: #333;
+    transform: translateY(-3px);
+}
+
+/* Empty cart */
+.empty-cart {
+    text-align: center;
+    font-size: 20px;
+    color: #555;
+    padding: 50px 20px;
+    animation: fadeInSlide 0.7s ease-in-out;
+}
+
+.empty-cart img {
+    width: 200px;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.link-accent {
+    color: #6200EE;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.link-accent:hover {
+    color: #3700B3;
+    transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInSlide {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === RECHARGE PAGE - 2 CARD WHITE STYLE === */
+
+.recharge-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 60px;
+}
+
+/* Hai thẻ trắng nổi bật */
+.recharge-container {
+    flex: 1 1 45%;
+    max-width: 500px;
+    min-width: 320px;
+    background: #fff;                /* Thẻ trắng */
+    color: #333;                     /* Chữ tối */
+    border-radius: 16px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* Hiệu ứng nổi sáng khi hover */
+.recharge-container:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Tiêu đề */
+.recharge-container h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1E2A8A;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Input label */
+.recharge-container form label {
+    display: block;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+/* Input field */
+.recharge-container form input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.recharge-container form input[type="number"]:focus {
+    border-color: #6200EE;
+    box-shadow: 0 0 8px rgba(98,0,238,0.3);
+}
+
+/* Button */
+.recharge-container form button,
+.card-submit {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #6200EE, #03DAC6);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.recharge-container form button:hover,
+.card-submit:hover {
+    background: linear-gradient(90deg, #3700B3, #018786);
+    transform: translateY(-2px);
+}
+
+/* Mệnh giá thẻ */
+.card-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.card-option {
+    display: inline-block;
+    background: #f8f8f8;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 15px 25px;
+    cursor: pointer;
+    color: #333;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.card-option:hover {
+    background: #eef;
+    border-color: #6200EE;
+    transform: translateY(-3px);
+}
+
+.card-option input {
+    display: none;
+}
+
+.card-option input:checked + span {
+    color: #6200EE;
+    font-weight: 700;
+}
+
+/* Message */
+.recharge-container .message {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.recharge-container .message.success {
+    color: #00C853;
+}
+
+.recharge-container .message.error {
+    color: #D50000;
+}
+
+/* Responsive - khi màn hình nhỏ */
+@media (max-width: 900px) {
+    .recharge-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+    .recharge-container {
+        width: 90%;
+    }
+}

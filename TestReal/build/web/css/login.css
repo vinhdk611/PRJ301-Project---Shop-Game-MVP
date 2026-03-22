@@ -1,0 +1,154 @@
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+/* === LOGIN BOX === */
+.login-box {
+    background-color: #fff; /* Giữ nền trắng */
+    border: 1px solid #ddd;
+    padding: 40px 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 400px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.login-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(98,0,238,0.25);
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #6200EE, #03DAC6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 1px;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* === INPUT FIELDS === */
+.login-box input[type="text"],
+.login-box input[type="password"],
+.login-box input[type="email"] {
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #333;
+    background: #f9f9f9;
+    outline: none;
+    transition: all 0.3s ease;
+    background-clip: padding-box, border-box;
+    background-origin: border-box;
+    background-image: linear-gradient(#fff, #fff), linear-gradient(90deg, #6200EE, #03DAC6);
+}
+
+.login-box input::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+.login-box input:focus {
+    border-color: #6200EE;
+    box-shadow: 0 0 10px rgba(98,0,238,0.4);
+    background: rgba(255,255,255,0.08);
+}
+
+/* === BUTTON === */
+.login-box button {
+    padding: 12px;
+    background: linear-gradient(90deg, #6200EE, #03DAC6);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 14px rgba(98,0,238,0.3);
+}
+
+.login-box button:hover {
+    background: linear-gradient(90deg, #3700B3, #018786);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(98,0,238,0.4);
+}
+
+/* === EXTRA LINKS === */
+.login-box .extra-links {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.login-box .extra-links a {
+    color: #03DAC6;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.login-box .extra-links a:hover {
+    color: #6200EE;
+    transform: translateY(-2px);
+}
+
+/* === LOGIN MESSAGE === */
+.login-message {
+    background: rgba(98,0,238,0.1);
+    color: #03DAC6;
+    padding: 12px 15px;
+    border: 1px solid rgba(98,0,238,0.3);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 14px;
+    animation: showMessage 0.5s ease forwards;
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes showMessage {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floatLight {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(60px, 40px);
+    }
+}

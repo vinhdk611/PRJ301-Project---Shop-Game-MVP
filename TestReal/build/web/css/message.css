@@ -1,0 +1,75 @@
+/* === MESSAGE BOX (CÔNG NGHỆ HIỆN ĐẠI) === */
+.message-box {
+    margin: 25px auto;
+    padding: 14px 22px;
+    max-width: 600px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    animation: fadeInSlideTech 0.7s ease forwards;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+/* === SUCCESS === */
+.message-success {
+    background: linear-gradient(90deg, rgba(0,230,118,0.1), rgba(0,230,118,0.25));
+    border-left: 5px solid #00E676;
+    box-shadow: 0 0 12px rgba(0,230,118,0.35);
+}
+
+.message-success::before {
+    content: "✔";
+    font-weight: bold;
+    color: #00E676;
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+/* === ERROR === */
+.message-error {
+    background: linear-gradient(90deg, rgba(244,67,54,0.1), rgba(244,67,54,0.25));
+    border-left: 5px solid #F44336;
+    box-shadow: 0 0 12px rgba(244,67,54,0.35);
+}
+
+.message-error::before {
+    content: "⚠";
+    font-weight: bold;
+    color: #F44336;
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+/* === Hover Effect (nhẹ nhàng phát sáng) === */
+.message-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(98,0,238,0.25);
+}
+
+/* === ANIMATION === */
+@keyframes fadeInSlideTech {
+    0% {
+        opacity: 0;
+        transform: translateY(-15px) scale(0.98);
+        filter: blur(4px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
